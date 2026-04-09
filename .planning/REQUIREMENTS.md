@@ -80,27 +80,27 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| PERS-01 | — | Pending |
-| PERS-02 | — | Pending |
-| PERS-03 | — | Pending |
-| PERS-04 | — | Pending |
-| PERS-05 | — | Pending |
-| PERS-06 | — | Pending |
-| REVW-01 | — | Pending |
-| REVW-02 | — | Pending |
-| REVW-03 | — | Pending |
-| REVW-04 | — | Pending |
-| OUTP-01 | — | Pending |
-| OUTP-02 | — | Pending |
-| OUTP-03 | — | Pending |
-| DIST-01 | — | Pending |
-| DIST-02 | — | Pending |
+| PERS-01 | Phase 1 | Pending |
+| PERS-02 | Phase 1 | Pending |
+| PERS-03 | Phase 2 | Pending |
+| PERS-04 | Phase 2 | Pending |
+| PERS-05 | Phase 3 | Pending |
+| PERS-06 | Phase 2 | Pending |
+| REVW-01 | Phase 5 | Pending |
+| REVW-02 | Phase 4 | Pending |
+| REVW-03 | Phase 6 | Pending |
+| REVW-04 | Phase 4 | Pending |
+| OUTP-01 | Phase 8 | Pending |
+| OUTP-02 | Phase 8 | Pending |
+| OUTP-03 | Phase 8 | Pending |
+| DIST-01 | Phase 7 | Pending |
+| DIST-02 | Phase 9 | Pending |
 
 **Coverage:**
 - v1 requirements: 15 total
-- Mapped to phases: 0
-- Unmapped: 15
+- Mapped to phases: 15
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-04-09*
-*Last updated: 2026-04-09 after initial definition*
+*Last updated: 2026-04-08 after roadmap creation*
