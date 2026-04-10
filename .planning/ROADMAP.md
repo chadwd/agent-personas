@@ -33,7 +33,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. A persona YAML missing a required field produces a clear, field-level error message (not a stack trace)
   3. A persona YAML with an invalid field type is caught at load time with an actionable message
   4. The persona loader returns a typed TypeScript object, not a raw JS object
-**Plans**: TBD
+**Plans**: 2 plans
+Plans:
+- [ ] 01-01-PLAN.md — Project scaffolding (package.json, tsconfig.json, jest.config.ts, test stubs)
+- [ ] 01-02-PLAN.md — Schema + loader implementation (src/schema.ts, src/errors.ts, src/loader.ts, personas/general-manager.yaml)
 
 ### Phase 2: Persona Attributes
 **Goal**: Each persona carries product-line tags, a tech comfort level, and enforces domain vocabulary — and these attributes produce meaningfully different outputs
@@ -134,7 +137,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Persona Schema & Validation | 0/TBD | Not started | - |
+| 1. Persona Schema & Validation | 0/2 | Planned | - |
 | 2. Persona Attributes | 0/TBD | Not started | - |
 | 3. Persona Library | 0/TBD | Not started | - |
 | 4. Prompt Engineering | 0/TBD | Not started | - |
