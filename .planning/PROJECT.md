@@ -12,7 +12,7 @@ Product teams get authentic dealership-perspective UX feedback on any ACV interf
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] YAML-based persona profiles with full depth (role, goals, daily workflow, tech comfort, pain points, vocabulary, pet peeves) — Validated in Phase 01: persona-schema-validation
 
 ### Active
 
@@ -59,10 +59,13 @@ The MVP targets Claude Code as the primary runtime. The architecture should make
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| YAML for persona storage | Human-readable, easy for PMs/designers to edit, version-controllable | — Pending |
+| YAML for persona storage | Human-readable, easy for PMs/designers to edit, version-controllable | Confirmed Phase 01 — js-yaml parses cleanly, Zod validates against typed schema |
 | Dual distribution (npm + copy-paste) | Different teams have different workflows; support both without extra work | — Pending |
 | Claude Code as MVP platform | Team's primary AI tool today; expand to others later | — Pending |
 | 8-12 personas for v1 | Enough to cover major dealership + auction roles without over-engineering | — Pending |
+| ESM-first package (`"type": "module"`) | Node 20+ target, tsup bundles ESM+CJS for consumers | Confirmed Phase 01 — jest uses --experimental-vm-modules, ts-jest ESM preset |
+| ts-node as devDependency | Jest requires it at runtime to parse jest.config.ts (undocumented peer dep) | Added Phase 01 |
+| Zod `.strict()` schema | Rejects unknown fields — catches typos like `goels` at load time (not silently dropped) | Confirmed Phase 01 |
 
 ## Evolution
 
@@ -82,4 +85,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-04-09 after initialization*
+*Last updated: 2026-04-16 after Phase 01 completion*
