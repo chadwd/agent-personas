@@ -12,7 +12,7 @@ From YAML schema to a working UX review tool: establish the persona data model a
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Persona Schema & Validation** - Define the YAML data contract and validation layer that everything else depends on
+- [x] **Phase 1: Persona Schema & Validation** - Define the YAML data contract and validation layer that everything else depends on (completed 2026-04-16)
 - [ ] **Phase 2: Persona Attributes** - Add product-line tagging, tech comfort calibration, and domain vocabulary to the schema
 - [ ] **Phase 3: Persona Library** - Write all 8-12 domain-specific persona YAML files with full depth
 - [ ] **Phase 4: Prompt Engineering** - Build system and user prompt templates that produce differentiated per-persona feedback
@@ -36,7 +36,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 2 plans
 Plans:
 - [x] 01-01-PLAN.md — Project scaffolding (package.json, tsconfig.json, jest.config.ts, test stubs)
-- [ ] 01-02-PLAN.md — Schema + loader implementation (src/schema.ts, src/errors.ts, src/loader.ts, personas/general-manager.yaml)
+- [x] 01-02-PLAN.md — Schema + loader implementation (src/schema.ts, src/errors.ts, src/loader.ts, personas/general-manager.yaml)
 
 ### Phase 2: Persona Attributes
 **Goal**: Each persona carries product-line tags, a tech comfort level, and enforces domain vocabulary — and these attributes produce meaningfully different outputs
@@ -137,7 +137,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Persona Schema & Validation | 1/2 | In Progress|  |
+| 1. Persona Schema & Validation | 2/2 | Complete   | 2026-04-16 |
 | 2. Persona Attributes | 0/TBD | Not started | - |
 | 3. Persona Library | 0/TBD | Not started | - |
 | 4. Prompt Engineering | 0/TBD | Not started | - |

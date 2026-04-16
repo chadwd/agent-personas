@@ -9,8 +9,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Persona Data
 
-- [ ] **PERS-01**: Persona YAML profiles with full attributes (role, goals, daily workflow, pain points, vocabulary, tech comfort, pet peeves, review lens)
-- [ ] **PERS-02**: Zod schema validation on persona load with helpful field-level error messages
+- [x] **PERS-01**: Persona YAML profiles with full attributes (role, goals, daily workflow, pain points, vocabulary, tech comfort, pet peeves, review lens)
+- [x] **PERS-02**: Zod schema validation on persona load with helpful field-level error messages
 - [ ] **PERS-03**: Product-line tagging on each persona (ACV Auctions, MAX, Capital, Transport)
 - [ ] **PERS-04**: Tech comfort calibration (low/medium/high) that produces meaningfully different feedback
 - [ ] **PERS-05**: 8-12 persona YAML files covering dealership staff and auction-side roles
@@ -80,8 +80,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| PERS-01 | Phase 1 | Pending |
-| PERS-02 | Phase 1 | Pending |
+| PERS-01 | Phase 1 | Complete |
+| PERS-02 | Phase 1 | Complete |
 | PERS-03 | Phase 2 | Pending |
 | PERS-04 | Phase 2 | Pending |
 | PERS-05 | Phase 3 | Pending |
