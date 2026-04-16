@@ -35,7 +35,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   4. The persona loader returns a typed TypeScript object, not a raw JS object
 **Plans**: 2 plans
 Plans:
-- [ ] 01-01-PLAN.md — Project scaffolding (package.json, tsconfig.json, jest.config.ts, test stubs)
+- [x] 01-01-PLAN.md — Project scaffolding (package.json, tsconfig.json, jest.config.ts, test stubs)
 - [ ] 01-02-PLAN.md — Schema + loader implementation (src/schema.ts, src/errors.ts, src/loader.ts, personas/general-manager.yaml)
 
 ### Phase 2: Persona Attributes
@@ -137,7 +137,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Persona Schema & Validation | 0/2 | Planned | - |
+| 1. Persona Schema & Validation | 1/2 | In Progress|  |
 | 2. Persona Attributes | 0/TBD | Not started | - |
 | 3. Persona Library | 0/TBD | Not started | - |
 | 4. Prompt Engineering | 0/TBD | Not started | - |
